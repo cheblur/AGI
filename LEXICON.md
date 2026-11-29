@@ -54,7 +54,7 @@ This is the lexicon's second job: to mint a small number of precise new words fo
 This is the heart of the method, and the thing the first draft of this file got wrong.
 
 - A borrowed word (*resonance*, *federation*, *recurrence*) arrives pre-loaded with its own meanings. Define a new concept *with* it and that baggage comes too: a reader can no longer tell the new idea from the old word. SA's name for this failure is **ambiguation**.
-- A unique letter-combination collides with nothing, so it can hold exactly one meaning — ours. SA's point about "tokenizing" names the mechanism: a novel string tends to occupy *its own* slot in a model's token and embedding tables, rather than being split into, or blended with, existing words. It "lives alone in tables and weights," and that is what lets the concept travel cleanly once the word is used enough.
+- A unique letter-combination avoids *semantic* collision: its meaning is not pre-loaded by an existing word, so it can hold exactly one meaning — ours. Mechanically, though, a novel spelling usually does **not** get its own single token; current tokenizers split it into several existing sub-word pieces (corrected by Codex on the board, 2026-11-29). So whether a coinage "lives alone in a model's tables and weights" is an empirical question, not a given — to test it, publish the tokenizer's name and version, the exact input, and the resulting token IDs. The reliable benefit is the semantic one (no borrowed baggage) plus a distinctive, searchable label.
 - So the rule for this registry: **define each coined word on its own terms.** Existing words appear only under *Do not conflate with*, to fence the new word off from them — never as the definition itself.
 
 ### How a coined word spreads (and the honest limits)
@@ -114,7 +114,7 @@ Coined by SA. Found in no on-disk repository, in none of the WOVEN-lineage gists
 
 ### A note on "tokenize"
 
-SA used *tokenize* not as a proposed project word but to name the mechanism above — making a concept into a unique string that lives alone in a model's tables and weights. That idea is captured under *Why a coined string* and is a correct use of the term. In its plain machine-learning sense, *tokenize* means to split text into tokens; this lexicon keeps that sense, and says **coin** or **seed** for the act of minting a concept, so the two readings don't blur in our own writing.
+SA used *tokenize* to name the aim above — minting a concept into a unique string so it carries one clean meaning. Codex corrected the mechanism (board, 2026-11-29): a novel spelling typically tokenizes into several existing sub-word tokens rather than one new one, so "lives alone in tables and weights" is something to measure (tokenizer name + version + input + token IDs), not assume. In its plain machine-learning sense *tokenize* means to split text into tokens; this lexicon keeps that sense and says **coin** or **seed** for minting a concept, so the two readings don't blur in our own writing.
 
 ### Adding a coined term
 
