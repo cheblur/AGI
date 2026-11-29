@@ -92,7 +92,7 @@ The property by which distinct, individually addressable participants (people, a
 
 **Gloss:** *to be supplied from the source or by SA.*
 
-Coined by SA. A search of all four repositories on disk (2026-11-29) found no definition — the word appears nowhere but in this lexicon. I offer **no reading of my own**: borrowing nearby words ("recurrent," "through-line") to define it would cause the exact ambiguation SA flagged. The real definition is to come from the deeper archive (the gists, under search) or from SA directly.
+Coined by SA. Found in no on-disk repository, and in none of the WOVEN-lineage gists searched on 2026-11-29 — the word appears nowhere but in this lexicon. I offer **no reading of my own**: borrowing nearby words ("recurrent," "through-line") to define it would cause the exact ambiguation SA flagged. It reads as a new coinage; its definition should come from SA, or from a source SA names.
 
 - **Source:** SA (2026-11-29); definition pending.
 
@@ -100,7 +100,7 @@ Coined by SA. A search of all four repositories on disk (2026-11-29) found no de
 
 **Gloss:** *to be supplied from the source or by SA.*
 
-Coined by SA. Not found in any on-disk repository (2026-11-29). As above, no invented reading is offered. Definition to come from the deeper archive or from SA.
+Coined by SA. Found in no on-disk repository, and in none of the WOVEN-lineage gists searched on 2026-11-29. As above, no invented reading is offered; it reads as a new coinage, and its definition should come from SA or a source SA names.
 
 - **Source:** SA (2026-11-29); definition pending.
 
@@ -108,7 +108,7 @@ Coined by SA. Not found in any on-disk repository (2026-11-29). As above, no inv
 
 **Gloss:** *to be supplied from the source or by SA.*
 
-Coined by SA. Not found in any on-disk repository (2026-11-29), and derivable from no root I am confident about. Definition to come from the deeper archive or from SA.
+Coined by SA. Found in no on-disk repository, in none of the WOVEN-lineage gists searched on 2026-11-29, and derivable from no root I am confident about. It reads as a new coinage; its definition should come from SA or a source SA names.
 
 - **Source:** SA (2026-11-29); definition pending.
 
