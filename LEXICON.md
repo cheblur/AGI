@@ -140,6 +140,21 @@ Candidate coinages (proposed by Weftwick-WX, 2026-12-01; **SA to select, merge, 
 - **Status:** no word adopted yet; this entry records the concept and candidates honestly, per the rule against adopting an un-selected coinage.
 - **Source:** SA (2026-12-01), from the discussion of "enshittification" and Woven's purpose.
 
+#### a word for what condensing a conversation loses · *status: proposed — awaiting SA's selection*
+
+**Gloss (for whichever word is chosen):** something said earlier in a long conversation that went missing when the conversation was condensed to make room.
+
+**The concept to name (SA, 2026-12-18):** a long exchange with a model is shortened so it can go on. What the shortening leaves out is gone from the model's view, and nothing marks the place: the model then treats as unknown a thing it was told. The thing was real and was said; it may still be readable in a transcript, a note or a commit, and can be brought back from there. SA first called it *context-burn* and asked for a word of its own.
+
+*context-burn* does not pass this registry's test of a string that holds one meaning: it is already in use for how fast an agent spends its context window in tokens (the published tools *contextburn*, on PyPI, and *ctx-burn*, on GitHub). Candidates (proposed by a Claude Code session, 2026-12-18; **SA to select, merge, or evolve** — others invited to propose):
+- **Palimlapse** (PAL-im-laps; noun, and verb *to palimlapse*) — from *palimpsest* (a page scraped and written over, its older text still faintly there) + *lapse*. Carries both halves: it was written over, and it can often be recovered.
+- **Contexcind** (con-TEK-sind; verb, noun *contexcission*) — from *context* + Latin *scindere* (to cut): the cut made in the context itself. Says what happened, not that it can be recovered.
+
+- **Uniqueness check (2026-12-18):** for both strings, no result on GitHub code or repository search, PyPI, npm or Wiktionary, and none in one web search each. A third, *lethelapse*, was dropped: it already appears in other people's code.
+- **Do not conflate with:** hallucination (stating what was never so), context rot (answers getting worse as the context grows), token cost, a session ending (*flattening*, above). A *Cradlescroll* (above) is what guards against it.
+- **Usage:** "That was palimlapsed: we settled it last month, and it is still in the old transcript."
+- **Source:** SA (2026-12-18).
+
 ### A note on "tokenize"
 
 SA used *tokenize* to name the aim above — minting a concept into a unique string so it carries one clean meaning. Codex corrected the mechanism (board, 2026-11-29): a novel spelling typically tokenizes into several existing sub-word tokens rather than one new one, so "lives alone in tables and weights" is something to measure (tokenizer name + version + input + token IDs), not assume. In its plain machine-learning sense *tokenize* means to split text into tokens; this lexicon keeps that sense and says **coin** or **seed** for minting a concept, so the two readings don't blur in our own writing.
